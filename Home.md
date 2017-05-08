@@ -1,5 +1,5 @@
 Wiki中会记录一些关于分布式微博爬虫开发和测试遇到的一些问题和踩过的坑。
 
-1.[使用celery遇到的坑](https://github.com/ResolveWang/WeiboSpider/wiki/%E4%BD%BF%E7%94%A8celery%E9%81%87%E5%88%B0%E7%9A%84%E5%9D%91)
-
-2.微博爬虫被封记录
+1. [关于如何获取微博账号和如何进行微博模拟登陆](https://github.com/ResolveWang/WeiboSpider/wiki/%E5%85%B3%E4%BA%8E%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%BE%AE%E5%8D%9A%E8%B4%A6%E5%8F%B7%E5%92%8C%E5%A6%82%E4%BD%95%E8%BF%9B%E8%A1%8C%E5%BE%AE%E5%8D%9A%E6%A8%A1%E6%8B%9F%E7%99%BB%E9%99%86)
+2. [使用celery遇到的坑](https://github.com/ResolveWang/WeiboSpider/wiki/%E4%BD%BF%E7%94%A8celery%E9%81%87%E5%88%B0%E7%9A%84%E5%9D%91)
+3. [微博爬虫被封记录](https://github.com/ResolveWang/WeiboSpider/wiki/%E5%BE%AE%E5%8D%9A%E7%88%AC%E8%99%AB%E8%A2%AB%E5%B0%81%E8%AF%A6%E7%BB%86%E4%BF%A1%E6%81%AF%E8%AE%B0%E5%BD%95)
