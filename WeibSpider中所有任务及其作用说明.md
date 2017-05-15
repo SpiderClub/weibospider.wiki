@@ -2,12 +2,14 @@
 
 |名称|作用|
 |---|-----|
-|login_queue|登录任务|
+|login_queue|登录任务，它必须最先执行，因为其它任务都得依赖它|
 |user_crawler|用户个人资料抓取任务|
+|fans_followers|粉丝和关注抓取任务，由`user_crawler`调用|
 |search_crawler|微博特定话题搜索任务|
-|fans_followers|粉丝和关注抓取任务|
 |home_crawler|用户主页抓取任务|
 |ajax_home_crawler|用户主页关于ajax请求的相关任务|
+|comment_crawler|抓取第一页评论的任务|
+|comment_page_crawler|根据第一页评论分发的抓取其它页评论的任务|
 
 使用任务路由的最大好处是你可以为不同的节点分配不同的任务，这样让整个系统的数据采集效率更高。比如用户抓取，一个http请求只能得到一个用户信息，而对于用户关注和粉丝抓取，一个http请求可以得到几十个关注或者粉丝用户的uid，所以可以部署一个用户关注或者粉丝抓取节点，部署10个或者更多的用户信息抓取节点，让任务能比较均衡地执行。
 
