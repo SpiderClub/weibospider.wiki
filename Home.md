@@ -7,3 +7,4 @@ Wiki中会记录一些关于分布式微博爬虫开发和测试遇到的一些�
 5. [PC端微博和移动端微博的未登录权限权限对比和信息完整度对比](https://github.com/ResolveWang/WeiboSpider/wiki/PC%E7%AB%AF%E5%BE%AE%E5%8D%9A%E5%92%8C%E7%A7%BB%E5%8A%A8%E7%AB%AF%E5%BE%AE%E5%8D%9A%E7%9A%84%E6%9C%AA%E7%99%BB%E5%BD%95%E6%9D%83%E9%99%90%E6%9D%83%E9%99%90%E5%AF%B9%E6%AF%94%E5%92%8C%E4%BF%A1%E6%81%AF%E5%AE%8C%E6%95%B4%E5%BA%A6%E5%AF%B9%E6%AF%94)
 6. [WeiboSpider中的所有任务及其说明和使用](https://github.com/ResolveWang/WeiboSpider/wiki/WeibSpider%E4%B8%AD%E6%89%80%E6%9C%89%E4%BB%BB%E5%8A%A1%E5%8F%8A%E5%85%B6%E4%BD%9C%E7%94%A8%E8%AF%B4%E6%98%8E)
 7. [微博评论抓取分析过程](https://github.com/ResolveWang/WeiboSpider/wiki/%E5%BE%AE%E5%8D%9A%E8%AF%84%E8%AE%BA%E6%8A%93%E5%8F%96%E5%88%86%E6%9E%90%E8%BF%87%E7%A8%8B)
+8. [如何构建一个分布式爬虫：理论篇](https://github.com/ResolveWang/WeiboSpider/wiki/%E5%A6%82%E4%BD%95%E6%9E%84%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%88%86%E5%B8%83%E5%BC%8F%E7%88%AC%E8%99%AB%EF%BC%9A%E7%90%86%E8%AE%BA%E7%AF%87)
