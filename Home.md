@@ -11,3 +11,4 @@ Wiki中会记录一些关于分布式微博爬虫开发和测试遇到的一些�
 9. [如何构建一个分布式爬虫：基础篇](https://github.com/ResolveWang/WeiboSpider/wiki/%E5%A6%82%E4%BD%95%E6%9E%84%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%88%86%E5%B8%83%E5%BC%8F%E7%88%AC%E8%99%AB%EF%BC%9A%E5%9F%BA%E7%A1%80%E7%AF%87)
 10. [如何构建一个分布式爬虫：实战篇](https://github.com/ResolveWang/WeiboSpider/wiki/%E5%A6%82%E4%BD%95%E6%9E%84%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%88%86%E5%B8%83%E5%BC%8F%E7%88%AC%E8%99%AB%EF%BC%9A%E5%AE%9E%E6%88%98%E7%AF%87)
 11. [使用pycharm进行远程单步调试](https://github.com/ResolveWang/WeiboSpider/wiki/%E7%94%A8pycharm%E8%BF%9C%E7%A8%8B%E5%8D%95%E6%AD%A5%E8%B0%83%E8%AF%95)
+12. [分布式微博爬虫的普通模式与极速模式]()
