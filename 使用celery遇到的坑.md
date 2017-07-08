@@ -38,3 +38,5 @@ app.conf.update(
 ```
 
 - 部分分布式节点一直出现```Received task```，但是却不执行其中的任务的情况。这种情况下重启worker节点一般就可以恢复。但是最好查查原因。通过查看[flower](https://github.com/mher/flower)的失败任务信息，才发现是插入数据的时候有的异常未被处理。这一点严格说来并不是celery的bug，不过也很令人费解。所以推荐在使用celery的时候配合使用flower做监控。
+
+- 有的系统上如果我们直接使用`celery -A tasks.workers worker -l info -c 1`可能在worker启动后马上就停止了，具体原因我还不不清楚，解决方法是在相应系统上指定任务队列，比如`celery -A tasks.workers -Q login_queue worker -l info -c 1`，这样的话，应该worker在启动后就不会退出了
