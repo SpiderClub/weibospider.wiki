@@ -42,3 +42,5 @@ app.conf.update(
 - 有的系统上如果我们直接使用`celery -A tasks.workers worker -l info -c 1`可能在worker启动后马上就停止了，具体原因我还不不清楚，解决方法是在相应系统上指定任务队列，比如`celery -A tasks.workers -Q login_queue worker -l info -c 1`，这样的话，应该worker在启动后就不会退出了
 
 - 有的时候，任务堆积特别严重，导致某些逻辑上优先级高的任务并未得到执行，比如登录任务应该在cookie过期之前执行，但是可能因为抓取任务太多导致登录任务得不到执行，具体解决方法可以查看[issue42](https://github.com/ResolveWang/weibospider/issues/42)
+
+- 关于如何停止celery worker：这个问题是一个群友问的，celery官方文档给了两种方式，这里只针对*nix用户：一种方式是使用诸如`pkill -9 -f 'celery worker'`或者` ps auxww | grep 'celery worker' | awk '{print $2}' | xargs kill -9`之类的命令，第二种方式是使用celery规定的信号给主进程发终止信号，`TERM`表示热关闭，需要等celery把所有未完成的任务都执行完;`QUIT`表示冷关闭，会直接关闭celery worker.更具体的信息可以阅读[官方文档](http://docs.celeryproject.org/en/latest/userguide/workers.html)
