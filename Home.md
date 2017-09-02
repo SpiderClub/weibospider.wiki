@@ -13,3 +13,5 @@ Wiki中会记录一些关于分布式微博爬虫开发和测试遇到的一些�
 11. [使用pycharm进行远程单步调试](https://github.com/ResolveWang/WeiboSpider/wiki/%E7%94%A8pycharm%E8%BF%9C%E7%A8%8B%E5%8D%95%E6%AD%A5%E8%B0%83%E8%AF%95)
 12. [分布式微博爬虫的普通模式与极速模式](https://github.com/ResolveWang/WeiboSpider/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E5%BE%AE%E5%8D%9A%E7%88%AC%E8%99%AB%E7%9A%84%E6%99%AE%E9%80%9A%E6%A8%A1%E5%BC%8F%E4%B8%8E%E6%9E%81%E9%80%9F%E6%A8%A1%E5%BC%8F)
 13. [数据库表字段说明](https://github.com/ResolveWang/weibospider/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E8%A1%A8%E5%AD%97%E6%AE%B5%E8%AF%B4%E6%98%8E)
+
+14. [celery+redis高可用方案](https://github.com/ResolveWang/weibospider/wiki/Celery%E9%85%8D%E7%BD%AERedis-Sentinel%E5%81%9A%E9%AB%98%E5%8F%AF%E7%94%A8)
