@@ -2,7 +2,8 @@
 
 一共有三种预选方案，第一种是使用redis cluster+haproxy+keepalived，一种方式使用redis sentinel，还有一种是使用codis这类redis proxy。
 
-我使用第一种方式搭建起来了一个高可用redis集群，它实现了接口透明，但是redis cluster只有一个db 0，没有其他db可用。并且使用这种方法，结合到celery上去，celery worker都未启起来。后来又翻了一下celery在github上的issue，感觉celery的作者并没打算去支持它，也可能是我能力不足，没找到相关的资料。所以我放弃这种方法了。
+我使用第一种方式搭建起来了一个高可用redis集群，它实现了接口透明，但是redis cluster只有一个db 0，没有其他db可用。并且使用这种方法，结合到celery上去，celery worker都未启起来。后来又翻了一下celery在github上的issue，感觉celery的作者并没打算去支持它，也可能是我能力不足，没找到相关的资料。所以我放弃这种方法了。如果有别的应用场景需要做redis的高可用，可以参考这种方案。可以阅读[这篇文章](http://www.cnblogs.com/wuxl360/p/5920330.html)和[这篇文章](http://haoningabc.iteye.com/blog/2378859)以自己实践。
+
 
 第三种方案的困难在于，我感觉[codis](https://github.com/CodisLabs/codis)的文档很少，搭建起来很费力，所以没有深入研究它，或许以后有时间，还是会去尝试的，多学一些以开拓视野。
 
