@@ -15,5 +15,5 @@
 ---
 经过大量分析，目前暂把微博的信息查看权限分为三类
 - 未登录且不需要Cookie：该类别下面目前只发现通过搜索接口`展开全文`这一个模块。url构造方式是http://s.weibo.com/ajax/direct/morethan140?mid={}， 比如http://s.weibo.com/ajax/direct/morethan140?mid=4157622578000858
-- 未登录但需要Cookie(主要是sub和subp，且对ip有一些要求，这种情况下最好把整个headers头部都序列化保存）：该类别下目前发现有所有转发、所有评论、搜索第一页、用户主页等模块、指定微博的详细信息等。这种情况主要会对ip进行限制。对于转发，有两种形式的url，一种会让你登录，才能查看其它信息，另外一种则可以直接查看，为了减轻账号的压力，可以使用直接查看的那种构成方式：*http://weibo.com/aj/v6/mblog/info/big?ajwvr=6&id={}&page={}*， 比如 *http://weibo.com/aj/v6/mblog/info/big?ajwvr=6&id=4158348120591284&page=12*,  此处的`id`是微博的`mid`。
+- 未登录但需要Cookie(主要是sub和subp，且对ip有一些要求，这种情况下最好把整个headers头部都序列化保存）：该类别下目前发现有所有转发、所有评论、搜索第一页、用户主页等模块、指定微博的详细信息等。这种情况主要会对ip进行限制。对于转发，有两种形式的url，一种会让你登录，才能查看其它信息，另外一种则可以直接查看，为了减轻账号的压力，可以使用直接查看的那种构成方式：*http://weibo.com/aj/v6/mblog/info/big?ajwvr=6&id={}&page={}*， 比如 *http://weibo.com/aj/v6/mblog/info/big?ajwvr=6&id=4158348120591284&page=12*,  此处的`id`是微博的`mid`。评论url是 *http://weibo.com/aj/v6/comment/big?ajwvr=6&id=4158348120591284&page=4* 。
 - 需要登录：该方式可以查看所有正常用户能查看的信息，但是会对采集频率进行限制，成本是最高的。
