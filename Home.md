@@ -15,3 +15,5 @@
 14. [数据库表字段说明](https://github.com/ResolveWang/weibospider/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E8%A1%A8%E5%AD%97%E6%AE%B5%E8%AF%B4%E6%98%8E)
 
 15. [celery+redis高可用方案](https://github.com/ResolveWang/weibospider/wiki/Celery%E9%85%8D%E7%BD%AERedis-Sentinel%E5%81%9A%E9%AB%98%E5%8F%AF%E7%94%A8)
+
+16. [web ui的管理后台具体使用](https://github.com/ResolveWang/weibospider/wiki/weibospider-web-ui%E7%9A%84%E5%85%B7%E4%BD%93%E4%BD%BF%E7%94%A8)
