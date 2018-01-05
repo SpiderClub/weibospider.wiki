@@ -4,7 +4,7 @@
 > docker build -f WeiboSpider/Dockerfile -t resolvewang/weibospider:v1.0 .
 
 构建好镜像后运行容器默认是接受所有任务路由，如果只接收部分，直接覆盖`CMD`的命令即可，比如我只想执行login任务，那么
-> docker run --name resolvewang/weibospider:v1.0 celery -A tasks.workers -Q login_queue worker -l info -c 1
+> docker run --name weibospider resolvewang/weibospider:v1.0 celery -A tasks.workers -Q login_queue worker -l info -c 1
 
 又比如通过docker启动定时器
 > docker run --name spiderbeater resolvewang/weibospider:v1.0 celery beat -A tasks.workers -l info
